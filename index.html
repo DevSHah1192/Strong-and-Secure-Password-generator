@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Free Password Generator</h1>
+    <p>Need a strong & secure password</p>
+
+    <div class="controls">
+        <label>Length: <span id="lenVal">12</span></label>
+        <input type="range" id="length" min="8" max="30" value="12">
+
+        <div class="options">
+            <label><input type="checkbox" id="upper" checked> A-Z</label>
+            <label><input type="checkbox" id="lower" checked> a-z</label>
+            <label><input type="checkbox" id="digits" checked> 0-9</label>
+            <label><input type="checkbox" id="special"> !@#$%</label>
+        </div>
+
+        <button onclick="generate()">Generate Password</button>
+    </div>
+
+    <!-- 🔐 RESULT SECTION -->
+    <div class="result-box">
+        <div class="password-output" id="output">
+            Your password will appear here
+        </div>
+
+        <div class="meta">
+            <span id="strength">Strength: -</span>
+            <span id="crack">Estimated crack time: -</span>
+        </div>
+
+        <button class="copy-btn" onclick="copyPassword()">📋 Copy Password</button>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

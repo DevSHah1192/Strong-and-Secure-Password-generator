@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("/assets/bg.png") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    color: white;
+    text-align: center;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.output {
+    margin-top: 20px;
+    padding: 12px;
+    background: #111;
+    border-radius: 6px;
+    font-size: 18px;
+    word-break: break-all;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+    background-image: url("/static/cybersecurity_NicoElNino-AlamyStockPhoto.jpg");  /* image name */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.7);  /* dark overlay */
+    padding: 30px;
+    border-radius: 12px;
+    width: 420px;
+
+    margin: auto;
+    margin-top: 100px;
+    color: white;
+    text-align: center;
+}
+
+.result-box {
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.password-output {
+    background: #000;
+    color: #00e5ff;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 18px;
+    word-break: break-all;
+    margin-bottom: 10px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+.copy-btn {
+    background: #00e5ff;
+    color: #000;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.copy-btn:hover {
+    background: #00c4d6;
+}
